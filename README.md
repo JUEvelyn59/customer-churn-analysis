@@ -22,7 +22,7 @@ This project demonstrates a complete data science workflow for customer churn pr
 
 ## Dataset
 
-The project uses `E Commerce Dataset.xlsx` for training and evaluation. The dataset contains customer information and a target variable indicating churn status.
+The project uses `E Commerce Dataset.xlsx` from Kaggle https://www.kaggle.com/datasets/ankitverma2010/ecommerce-customer-churn-analysis-and-prediction?resource=download for training and evaluation. The dataset contains customer information and a target variable indicating churn status.
 
 ## Requirements
 
@@ -193,11 +193,8 @@ The framework helps answer:
 7. Implement ensemble methods
 8. Integrate real-time A/B testing infrastructure for production use
 
-## License
 
-This project is for educational and portfolio purposes.
-
-## Author
+## Purpose 
 
 Created as part of a portfolio project demonstrating end-to-end machine learning capabilities.
 
