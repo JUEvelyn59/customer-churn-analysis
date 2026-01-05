@@ -1,0 +1,52 @@
+{
+  "best_model_name": "LightGBM",
+  "target_column": "Churn",
+  "selected_features": [
+    "CustomerID",
+    "Tenure",
+    "CityTier",
+    "WarehouseToHome",
+    "HourSpendOnApp",
+    "NumberOfDeviceRegistered",
+    "SatisfactionScore",
+    "NumberOfAddress",
+    "Complain",
+    "OrderAmountHikeFromlastYear",
+    "CouponUsed",
+    "OrderCount",
+    "DaySinceLastOrder",
+    "CashbackAmount",
+    "PreferredLoginDevice_Mobile Phone",
+    "PreferredLoginDevice_Phone",
+    "PreferredPaymentMode_COD",
+    "PreferredPaymentMode_Cash on Delivery",
+    "PreferredPaymentMode_Credit Card",
+    "PreferredPaymentMode_Debit Card",
+    "PreferredPaymentMode_E wallet",
+    "PreferredPaymentMode_UPI",
+    "Gender_Male",
+    "PreferedOrderCat_Grocery",
+    "PreferedOrderCat_Laptop & Accessory",
+    "PreferedOrderCat_Mobile",
+    "PreferedOrderCat_Mobile Phone",
+    "PreferedOrderCat_Others",
+    "MaritalStatus_Married",
+    "MaritalStatus_Single"
+  ],
+  "categorical_columns": [
+    "PreferredLoginDevice",
+    "PreferredPaymentMode",
+    "Gender",
+    "PreferedOrderCat",
+    "MaritalStatus"
+  ],
+  "label_encoders": {},
+  "model_performance": {
+    "Accuracy": 0.9911190053285968,
+    "Precision": 0.9736842105263158,
+    "Recall": 0.9736842105263158,
+    "F1-Score": 0.9736842105263158,
+    "ROC-AUC": 0.9991846603688709,
+    "Average Precision": 0.996359528707111
+  }
+}
