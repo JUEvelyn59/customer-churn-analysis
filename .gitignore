@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# Model files (generated - can be regenerated)
+*.pkl
+*.joblib
+*.h5
+*.model
+
+# Data files (optional - exclude if large, or use Git LFS)
+# *.xlsx
+# *.csv
+# *.parquet
+
+# Metadata files (generated)
+model_metadata.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local

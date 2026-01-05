@@ -18,6 +18,7 @@ This project demonstrates a complete data science workflow for customer churn pr
 - **Model Evaluation**: Comprehensive metrics including Accuracy, Precision, Recall, F1-Score, ROC-AUC
 - **Model Interpretability**: Feature importance analysis and SHAP values
 - **Deployment**: Saved models and reusable prediction functions
+- **A/B Testing Framework**: Simulation framework for testing retention strategies with statistical significance testing
 
 ## Dataset
 
@@ -44,6 +45,7 @@ pip install -r requirements.txt
 - openpyxl >= 3.1.0
 - jupyter >= 1.0.0
 - shap >= 0.42.0 (optional, for model interpretability)
+- scipy >= 1.10.0 (for statistical analysis and A/B testing)
 
 ## Usage
 
@@ -75,6 +77,7 @@ The notebook is organized into the following sections:
 8. **Business Insights**: Key findings and recommendations
 9. **Deployment-Ready Code**: Save models and create prediction functions
 10. **Summary**: Project summary and next steps
+11. **A/B Testing Framework**: Test retention strategies with statistical analysis and visualization
 
 ### Using the Saved Model
 
@@ -120,6 +123,7 @@ The notebook compares multiple models and selects the best-performing one based 
 5. **Feature Engineering**: Creates meaningful new features
 6. **Model Interpretability**: Feature importance and SHAP values
 7. **Deployment Ready**: Saves models and creates reusable functions
+8. **A/B Testing Framework**: Simulates retention interventions with statistical significance testing, sensitivity analysis, and visualization
 
 ### Best Practices
 
@@ -161,6 +165,23 @@ Portfolio project/
 - Code is modular and well-commented
 - The notebook handles various data types and structures automatically
 
+## A/B Testing Framework
+
+The notebook includes a comprehensive A/B testing framework for evaluating retention strategies:
+
+- **Group Assignment**: Multiple strategies (top-K risk-based, random assignment)
+- **Treatment Simulation**: Simulates retention interventions with configurable effect sizes
+- **Statistical Analysis**: Two-proportion z-test for significance testing
+- **Visualization**: Charts comparing control vs treatment groups, treatment effects, and significance
+- **Sensitivity Analysis**: Tests multiple treatment effect scenarios (10%, 20%, 30%, etc.)
+- **Business Reporting**: Summary reports with actionable insights and recommendations
+
+The framework helps answer:
+- Which customers should receive retention offers?
+- What is the expected impact of retention strategies?
+- Is the treatment effect statistically significant?
+- What is the optimal treatment effect size?
+
 ## Future Improvements
 
 1. Fine-tune the best model with additional hyperparameter optimization
@@ -170,7 +191,7 @@ Portfolio project/
 5. Create automated reports and dashboards
 6. Add more advanced feature engineering techniques
 7. Implement ensemble methods
-8. Add A/B testing framework
+8. Integrate real-time A/B testing infrastructure for production use
 
 ## License
 
